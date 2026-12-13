@@ -14,11 +14,8 @@ export const CONFIG = {
   calUrl: 'https://cal.com/parshipcy/15min',
   resumeUrl:
     'https://drive.google.com/file/d/15CFhvnnc2Fe7a-I3RXlhocpU_70HSQOE/view?usp=sharing',
-  about: [
-    'I am Parship, a Software Engineer who builds fullstack applications and contributes to opensource projects, with focus on building reliable software.',
-    'I work primarily with React, TypeScript, and Node.js, building applications end to end. Also exploring Gen AI and integrating AI capabilities into applications.',
-    'On the backend, I work with distributed systems and observability, focusing on reliability, correctness, and predictable failure handling.',
-  ],
+  about:
+    "Builder at heart and Software Developer by craft. I love turning ideas into software, exploring GenAI, and diving deep into distributed systems, observability, and reliability.",
   quote: {
     text: 'The only way to make sense out of change is to plunge into it, move with it, and join the dance.',
     by: '- Alan Watts',

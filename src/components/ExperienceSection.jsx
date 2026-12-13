@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom';
 import { SectionHead } from './SectionHead';
 
 export function ExpItem({ e, showDetails = false }) {
@@ -74,13 +73,7 @@ export function ExperienceSection({ items }) {
       <SectionHead id="h-work" title="Experience" to="/experience" label="View all" />
       <div>
         {items.map((e) => (
-          <Link
-            key={e.company + e.period}
-            className="exp-link"
-            to="/experience"
-          >
-            <ExpItem e={e} />
-          </Link>
+          <ExpItem key={e.company + e.period} e={e} />
         ))}
       </div>
     </section>

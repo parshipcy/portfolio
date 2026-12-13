@@ -304,7 +304,7 @@ h2,
 }
 
 .hero {
-  padding: 16px 0 16px;
+  padding: 16px 0 8px;
   overflow: visible;
 }
 
@@ -526,23 +526,17 @@ h2,
   font-size: 11px;
 }
 
-.about-list {
-  display: grid;
-  gap: 10px;
-  padding-left: 1.15rem;
-  list-style: disc;
+#about {
+  border-top: none;
+  padding-top: 10px;
+}
+
+.about-copy {
+  margin: 0;
+  max-width: 62ch;
   color: var(--text);
   font-size: 16px;
   line-height: 1.65;
-}
-
-.about-list li::marker {
-  color: var(--muted);
-}
-
-.exp-link {
-  display: block;
-  color: inherit;
 }
 
 .exp {
@@ -550,12 +544,11 @@ h2,
   border-bottom: none;
 }
 
-.band .exp-link:first-child .exp,
-.band > .exp:first-child {
+.band > .exp:first-child,
+.band > div > .exp:first-child {
   padding-top: 0;
 }
 
-.exp-link + .exp-link .exp,
 .exp + .exp {
   border-top: 1px solid var(--border);
 }
