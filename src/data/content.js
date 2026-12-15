@@ -15,7 +15,7 @@ export const CONFIG = {
   resumeUrl:
     'https://drive.google.com/file/d/15CFhvnnc2Fe7a-I3RXlhocpU_70HSQOE/view?usp=sharing',
   about:
-    "Builder at heart and Software Developer by craft. Diving deep into Gen AI, distributed systems and observability. In my free time, I love to contribute to opensource.",
+    "Builder at heart and Software Developer by craft. Diving deep into distributed systems and observability. In my free time, I love to contribute to opensource.",
   quote: {
     text: 'The only way to make sense out of change is to plunge into it, move with it, and join the dance.',
     by: '- Alan Watts',
